@@ -1,0 +1,150 @@
+{
+  "banking_and_finance": {
+    "category_name": "Banking & Financial Services",
+    "escalation_levels": [
+      {
+        "level": 1,
+        "authority": "Bank / NBFC Internal Grievance Redressal Officer (GRO) / Principal Nodal Officer",
+        "official_link": "Respective Bank / Regulated Entity Official Grievance Portal",
+        "helpline": "Respective Bank Customer Care / Nodal Officer Contact",
+        "wait_days_before_escalating": 30,
+        "notes": "Report unauthorized electronic transactions within 3 working days for zero liability. Escalate after 30 days if unresolved or unsatisfactory."
+      },
+      {
+        "level": 2,
+        "authority": "Reserve Bank of India (RBI) Ombudsman (Integrated Ombudsman Scheme)",
+        "official_link": "https://cms.rbi.org.in",
+        "helpline": "14448",
+        "email": "crpc@rbi.org.in",
+        "wait_days_before_escalating": "Until Ombudsman Award or rejection order is issued",
+        "notes": "Must file within 90 days of receiving the bank's final reply or expiry of the 30-day waiting period."
+      },
+      {
+        "level": 3,
+        "authority": "Appellate Authority under RBI Integrated Ombudsman Scheme",
+        "official_link": "https://cms.rbi.org.in",
+        "helpline": "14448",
+        "wait_days_before_escalating": 30,
+        "notes": "File appeal within 30 days of receiving the Ombudsman's Award or rejection order."
+      }
+    ]
+  },
+  "consumer_complaints": {
+    "category_name": "Consumer Complaints & E-Commerce",
+    "escalation_levels": [
+      {
+        "level": 1,
+        "authority": "Company / Seller / E-Commerce Platform Grievance Officer",
+        "official_link": "Seller / Platform Official Grievance Redressal Page",
+        "helpline": "Company Customer Support / Grievance Officer Email",
+        "wait_days_before_escalating": 15,
+        "notes": "E-commerce Grievance Officers must resolve within 30 days (acknowledge within 48 hours). For general sellers, send a written notice giving 15 days."
+      },
+      {
+        "level": 2,
+        "authority": "National Consumer Helpline (NCH), Department of Consumer Affairs",
+        "official_link": "https://consumerhelpline.gov.in",
+        "helpline": "1915 / 1800-11-4000 (WhatsApp/SMS: 8800001915)",
+        "wait_days_before_escalating": 30,
+        "notes": "Pre-litigation resolution; NCH gives the company up to 30 days to respond."
+      },
+      {
+        "level": 3,
+        "authority": "Consumer Disputes Redressal Commission via e-Jagriti (formerly e-Daakhil)",
+        "official_link": "https://e-jagriti.gov.in",
+        "legacy_link": "https://edaakhil.nic.in",
+        "helpline": "011-24305702 / 011-24305703",
+        "wait_days_before_escalating": 21,
+        "notes": "District Commission (up to Rs 50 lakh), State Commission (Rs 50 lakh to Rs 2 crore), National Commission (above Rs 2 crore). File within 2 years of cause of action; admissibility decided within 21 days."
+      }
+    ]
+  },
+  "cybercrime_and_fraud": {
+    "category_name": "Cybercrime & Online Financial Fraud",
+    "escalation_levels": [
+      {
+        "level": 1,
+        "authority": "National Cyber Crime Helpline & Reporting Portal (I4C, MHA) + Your Bank",
+        "official_link": "https://cybercrime.gov.in",
+        "helpline": "1930",
+        "wait_days_before_escalating": 0,
+        "notes": "0-day wait for financial fraud: call 1930 immediately to freeze funds, submit evidence on cybercrime.gov.in within 24 hours, and notify your bank within 3 working days. For non-emergency complaints, wait 7 to 10 days for initial State Cyber Cell response."
+      },
+      {
+        "level": 2,
+        "authority": "Local Cyber Crime Police Station / State Cyber Cell (Formal FIR)",
+        "official_link": "https://cybercrime.gov.in",
+        "helpline": "112",
+        "wait_days_before_escalating": 10,
+        "notes": "Visit with printed portal acknowledgement to register a formal FIR if no action occurs within 7 to 10 days."
+      },
+      {
+        "level": 3,
+        "authority": "Superintendent of Police (SP) / DCP (Cyber Crime) or Judicial Magistrate (Section 175(3) BNSS)",
+        "official_link": "https://cybercrime.gov.in",
+        "helpline": "1930 / 112",
+        "wait_days_before_escalating": 15,
+        "notes": "Escalate to senior police leadership or seek a Magistrate's direction to register and investigate the FIR."
+      }
+    ]
+  },
+  "education_grievances": {
+    "category_name": "Education (Colleges & Universities)",
+    "escalation_levels": [
+      {
+        "level": 1,
+        "authority": "Institution's Students' Grievance Redressal Committee (SGRC)",
+        "official_link": "Institution's Official SGRC Grievance Portal",
+        "helpline": "Institution SGRC Chairperson / Nodal Officer",
+        "wait_days_before_escalating": 15,
+        "notes": "SGRC must review the complaint and submit its recommendations within 15 working days."
+      },
+      {
+        "level": 2,
+        "authority": "University Ombudsperson",
+        "official_link": "University Official Website / Ombudsperson Contact",
+        "helpline": "University Ombudsperson Office",
+        "wait_days_before_escalating": 30,
+        "notes": "Appeal to the Ombudsperson within 15 days of receiving the SGRC decision; Ombudsperson resolves within 30 days."
+      },
+      {
+        "level": 3,
+        "authority": "UGC e-Samadhan Portal / AICTE Public Grievance Redressal Cell",
+        "official_link": "https://samadhaan.ugc.ac.in (UGC) | https://www.aicte.gov.in/bureaus/grievance-redressal (AICTE)",
+        "helpline": "1800-111-656 (UGC) | 1800-180-5522 (Anti-Ragging) | 011-29581515 (AICTE IVRS)",
+        "email": "complaint@aicte-india.org",
+        "wait_days_before_escalating": 20,
+        "notes": "UGC e-Samadhan states a 20 working days reply window for student grievances."
+      }
+    ]
+  },
+  "government_services": {
+    "category_name": "Government Services & Public Grievances",
+    "escalation_levels": [
+      {
+        "level": 1,
+        "authority": "Concerned Ministry / Department / State Nodal Grievance Officer via CPGRAMS",
+        "official_link": "https://pgportal.gov.in",
+        "helpline": "1800-11-6012",
+        "wait_days_before_escalating": 21,
+        "notes": "CPGRAMS has a 21-day service-level timeline for disposal or an interim reply; send reminders via portal after day 21."
+      },
+      {
+        "level": 2,
+        "authority": "Nodal Appellate Authority on CPGRAMS",
+        "official_link": "https://pgportal.gov.in",
+        "helpline": "1800-11-6012",
+        "wait_days_before_escalating": 30,
+        "notes": "Rate the closed resolution as 'Poor' to unlock the appeal option within 30 days; Appellate Authority has 30 days to decide."
+      },
+      {
+        "level": 3,
+        "authority": "Directorate of Public Grievances (DPG), Cabinet Secretariat / DARPG",
+        "official_link": "https://dpg.gov.in | https://pgportal.gov.in/Home/ContactUs",
+        "helpline": "011-23742133 / 011-23401479",
+        "wait_days_before_escalating": 30,
+        "notes": "For unresolved grievances falling under central ministries/organizations covered by DPG."
+      }
+    ]
+  }
+}

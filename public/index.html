@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resolvia — From 'I got cheated' to a ready-to-file complaint</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <button type="button" id="brandBtn" class="brand" aria-label="Go to Home">
+        <span class="brand-mark">R</span>
+        <span class="brand-name">Resolvia</span>
+      </button>
+      <span class="topbar-badge">Guidance only, not legal advice</span>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- PAGE 1: HOME -->
+    <section id="page-home" class="page active" aria-labelledby="home-title">
+      <div class="card hero-card">
+        <p class="eyebrow">Consumer &amp; Citizen Complaint Helper</p>
+        <h1 id="home-title" class="hero-title">From 'I got cheated' to a ready-to-file complaint</h1>
+        <p class="hero-subtitle">
+          Explain what happened in plain words. Resolvia helps you understand your rights, draft a formal complaint letter, and see your next escalation steps.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" id="startBtn" class="btn btn-primary btn-lg">Start</button>
+        </div>
+
+        <div class="how-it-works">
+          <div class="step-pill">
+            <span class="step-num">1</span>
+            <span>Share what happened</span>
+          </div>
+          <div class="step-pill">
+            <span class="step-num">2</span>
+            <span>Review your rights</span>
+          </div>
+          <div class="step-pill">
+            <span class="step-num">3</span>
+            <span>Copy &amp; file your letter</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: FORM -->
+    <section id="page-form" class="page" aria-labelledby="form-title" hidden>
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 id="form-title">Tell us what happened</h2>
+            <p class="muted">Fill in the details below, or load a demo case to test offline.</p>
+          </div>
+          <button type="button" id="toggleDemoBtn" class="btn btn-secondary btn-sm">
+            Load demo case
+          </button>
+        </div>
+
+        <!-- Demo case selector (hidden until "Load demo case" is clicked) -->
+        <div id="demoPanel" class="demo-panel" hidden>
+          <p class="demo-panel-title">Choose a pre-filled demo case (works with no internet or API):</p>
+          <div class="demo-buttons">
+            <button type="button" class="btn btn-outline demo-choice" data-demo-index="0">
+              1. Bank/UPI — Failed transfer (₹12,500)
+            </button>
+            <button type="button" class="btn btn-outline demo-choice" data-demo-index="1">
+              2. Rental/PG/Hostel — Deposit withheld (₹18,000)
+            </button>
+            <button type="button" class="btn btn-outline demo-choice" data-demo-index="2">
+              3. E-commerce/Product — Refund denied (₹42,999)
+            </button>
+          </div>
+        </div>
+
+        <div id="formError" class="alert alert-error" role="alert" hidden></div>
+
+        <form id="complaintForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="category">Category <span class="req">*</span></label>
+              <select id="category" name="category" required>
+                <option value="">Select a category...</option>
+                <option value="Bank/UPI">Bank/UPI</option>
+                <option value="College/Education">College/Education</option>
+                <option value="Rental/PG/Hostel">Rental/PG/Hostel</option>
+                <option value="E-commerce/Product">E-commerce/Product</option>
+                <option value="Telecom/Internet">Telecom/Internet</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="language">Language</label>
+              <select id="language" name="language">
+                <option value="English">English</option>
+                <option value="Tamil">Tamil</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="companyName">Company / Institution name</label>
+              <input
+                type="text"
+                id="companyName"
+                name="companyName"
+                placeholder="e.g., ABC Bank, XYZ PG, ShopKart"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="amountLost">Amount lost</label>
+              <input
+                type="text"
+                id="amountLost"
+                name="amountLost"
+                placeholder="e.g., ₹12,500"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="incidentDate">Date</label>
+              <input type="date" id="incidentDate" name="date" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="whatHappened">What happened? <span class="req">*</span></label>
+            <textarea
+              id="whatHappened"
+              name="whatHappened"
+              rows="5"
+              required
+              placeholder="Describe clearly what happened, including order/transaction IDs or promises made."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="alreadyTried">What have you already tried?</label>
+            <textarea
+              id="alreadyTried"
+              name="alreadyTried"
+              rows="3"
+              placeholder="e.g., Called customer care twice, sent an email on 15 Nov, visited branch..."
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="backToHomeBtn" class="btn btn-ghost">Back</button>
+            <div class="form-actions-right">
+              <button
+                type="button"
+                id="viewOfflineDemoBtn"
+                class="btn btn-secondary"
+                hidden
+              >
+                View saved demo result (Offline)
+              </button>
+              <button type="submit" id="submitBtn" class="btn btn-primary">
+                Generate complaint
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- PAGE 3: RESULTS -->
+    <section id="page-results" class="page" aria-labelledby="results-title" hidden>
+      <div class="alert alert-info">
+        <strong>Note:</strong> Guidance only, not legal advice. Review and customize the letter before sending.
+      </div>
+
+      <div class="results-header">
+        <div>
+          <h2 id="results-title">Your complaint kit</h2>
+          <p id="resultsMeta" class="muted"></p>
+        </div>
+        <div class="results-top-actions">
+          <button type="button" id="editDetailsBtn" class="btn btn-secondary btn-sm">Edit details</button>
+          <button type="button" id="startOverBtn" class="btn btn-ghost btn-sm">Start over</button>
+        </div>
+      </div>
+
+      <div class="card result-card">
+        <h3>Your rights</h3>
+        <ul id="rightsList" class="rights-list"></ul>
+      </div>
+
+      <div class="card result-card">
+        <div class="letter-head">
+          <h3>Your complaint letter</h3>
+          <button type="button" id="copyLetterBtn" class="btn btn-primary btn-sm">
+            Copy letter
+          </button>
+        </div>
+        <p class="muted small">You can edit the letter directly below before copying.</p>
+        <textarea id="complaintLetter" class="letter-box" rows="14"></textarea>
+        <p id="copyStatus" class="copy-status" aria-live="polite"></p>
+      </div>
+
+      <div class="results-two-col">
+        <div class="card result-card">
+          <h3>Escalation steps</h3>
+          <ol id="escalationList" class="escalation-list"></ol>
+        </div>
+
+        <div class="card result-card">
+          <h3>What to attach</h3>
+          <ul id="attachmentsList" class="checklist"></ul>
+        </div>
+      </div>
+
+      <p class="disclaimer-footer">Guidance only, not legal advice.</p>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

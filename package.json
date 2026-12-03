@@ -1,0 +1,13 @@
+{
+  "name": "resolvia",
+  "version": "1.0.0",
+  "description": "Resolvia - From 'I got cheated' to a ready-to-file complaint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
